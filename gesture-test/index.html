@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ishara Care: gesture test</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.22.0/dist/ort.min.js"></script>
+</head>
+<body>
+<h1>Ishara Care: gesture test</h1>
+<p>Test tool only. Nothing is sent to anyone, and no video is saved or uploaded.</p>
+<p id="status" role="status">Loading model…</p>
+<main>
+  <section>
+    <div class="stage"><video id="video" autoplay playsinline muted></video><canvas id="overlay"></canvas></div>
+    <button id="start" disabled>Start camera</button>
+    <p id="live">No hand</p>
+    <progress id="hold" max="1" value="0" aria-label="Hold progress"></progress>
+    <div id="pending" hidden>
+      <h2 id="ask"></h2>
+      <p>Confirm with thumbs up or by holding the same gesture again. Thumbs down cancels.</p>
+      <button id="yes">Confirm</button> <button id="no">Cancel</button>
+    </div>
+    <ul id="log" aria-live="polite"></ul>
+  </section>
+  <section>
+    <h2>Measure accuracy</h2>
+    <label>Person ID <input id="person" value="p01"></label>
+    <label>Lighting <select id="light"><option>good</option><option>dim</option></select></label>
+    <label>Gesture <select id="target"></select></label>
+    <button id="trial" disabled>Start one trial (5 s)</button>
+    <button id="free" disabled>Start free-movement test</button>
+    <p id="result"></p>
+    <table><thead><tr><th>Gesture</th><th>Correct</th><th>Wrong</th><th>Missed</th></tr></thead><tbody id="summary"></tbody></table>
+    <p id="freesum"></p>
+    <button id="download">Download results (CSV)</button>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
