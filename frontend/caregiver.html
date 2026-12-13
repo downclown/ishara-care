@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard · Ishara Care</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><b>Ishara Care</b><span id="who"></span><a href="history.html">History</a><button id="logout">Log out</button></header>
+<h1>Active requests</h1>
+<p id="offline" class="alert" hidden>Connection lost. This list may be out of date.</p>
+<button id="sound">Turn on sound alerts</button>
+<p id="empty" hidden>No active requests.</p><ul id="list"></ul>
+<script type="module" src="caregiver.js"></script>
+</body>
+</html>

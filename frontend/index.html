@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home · Ishara Care</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><b>Ishara Care</b></header>
+<h1>Ask for help with a hand gesture</h1>
+<p>Patients send a request by gesture or button. Their caregiver sees it and replies.</p>
+<p class="note">Student prototype. Not a medical or emergency device.</p>
+<form id="form" class="card">
+  <h2 id="heading">Log in</h2>
+  <label>Username <input name="username" required minlength="3" pattern="[A-Za-z0-9_]+" autocomplete="username"></label>
+  <label>Password (8 or more characters) <input name="password" type="password" required minlength="8"></label>
+  <div id="extra" hidden>
+    <label>I am a <select name="role"><option value="caregiver">Caregiver</option><option value="patient">Patient</option></select></label>
+    <label>Caregiver username (patients only) <input name="caregiver"></label>
+  </div>
+  <button>Continue</button> <button type="button" id="switch">Create an account</button>
+  <p id="error" role="alert"></p>
+</form>
+<script type="module" src="home.js"></script>
+</body>
+</html>
