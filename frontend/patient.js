@@ -1,7 +1,8 @@
 import { $, TEXT, api, el, start } from "./common.js";
 import { normalize, softmax, HoldDetector } from "./logic.js";
 
-const GESTURES = { come_palm: "come", water_fist: "water", discomfort_peace: "discomfort" };
+const GESTURES = { come_palm: "come", water_fist: "water", discomfort_peace: "discomfort",
+  toilet_ok: "toilet", hungry_call: "hungry", pain_rock: "pain", medicine_one: "medicine" };
 const STATUS = { sent: "Sent, waiting", acknowledged: "Your caregiver has seen it", resolved: "Done" };
 const CDN = "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14";
 let pending = null, timer, sending = false;

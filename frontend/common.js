@@ -1,5 +1,6 @@
 export const $ = id => document.getElementById(id);
-export const TEXT = { come: "Please come", water: "I need water", discomfort: "I am uncomfortable" };
+export const TEXT = { come: "Please come", water: "I need water", discomfort: "I am uncomfortable",
+  toilet: "I need the toilet", hungry: "I am hungry", pain: "I am in pain", medicine: "I need my medicine" };
 
 export async function api(path, body, method = body ? "POST" : "GET") {
   const res = await fetch(`/api/${path}`, { method, signal: AbortSignal.timeout(8000),

@@ -42,7 +42,7 @@ class Register(Login):
 
 
 class NewRequest(BaseModel):
-    kind: Literal["come", "water", "discomfort"]
+    kind: Literal["come", "water", "discomfort", "toilet", "hungry", "pain", "medicine"]
     client_id: str = Field(min_length=8, max_length=64)
 
 
