@@ -7,11 +7,8 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><b>Ishara Care</b><span id="who"></span><a href="history.html">History</a><button id="logout">Log out</button></header>
-<h1>Active requests</h1>
-<p id="offline" class="alert" hidden>Connection lost. This list may be out of date.</p>
-<button id="sound">Turn on sound alerts</button>
-<p id="empty" hidden>No active requests.</p><ul id="list"></ul>
+<header><b>Ishara Care</b><span id="who"></span><a href="history.html" data-t="history"></a><button id="logout" data-t="logout"></button></header><h1 data-t="active"></h1><p data-t="offline" id="offline" class="alert" hidden></p>
+<button id="sound" data-t="sound"></button><p data-t="empty" id="empty" hidden></p><ul id="list"></ul>
 <script type="module" src="caregiver.js"></script>
 </body>
 </html>

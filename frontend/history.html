@@ -7,9 +7,8 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><b>Ishara Care</b><span id="who"></span><a href="caregiver.html">Dashboard</a><button id="logout">Log out</button></header>
-<h1>History</h1><p id="offline" class="alert" hidden>Connection lost.</p>
-<div class="scroll"><table><thead><tr><th>Sent</th><th>Patient</th><th>Request</th><th>Status</th><th>Response time</th></tr></thead><tbody id="rows"></tbody></table></div>
+<header><b>Ishara Care</b><span id="who"></span><a href="caregiver.html" data-t="dash"></a><button id="logout" data-t="logout"></button></header><h1 data-t="history"></h1><p data-t="offline" id="offline" class="alert" hidden></p>
+<div class="scroll"><table><thead><tr><th data-t="when"></th><th data-t="patient"></th><th data-t="request"></th><th data-t="status"></th><th data-t="wait"></th></tr></thead><tbody id="rows"></tbody></table></div>
 <script type="module" src="history.js"></script>
 </body>
 </html>

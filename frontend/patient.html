@@ -7,18 +7,12 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><b>Ishara Care</b><span id="who"></span><button id="logout">Log out</button></header>
-<p id="offline" class="alert" hidden>No connection. Requests may not reach your caregiver.</p>
-<div id="pending" class="card" hidden><h2 id="ask"></h2><button id="yes">Send</button> <button id="no">Cancel</button></div>
-<p id="message" role="status"></p>
-<div class="big"><button data-kind="come">Please come</button><button data-kind="water">I need water</button><button data-kind="discomfort">I am uncomfortable</button><button data-kind="toilet">I need the toilet</button><button data-kind="hungry">I am hungry</button><button data-kind="pain">I am in pain</button><button data-kind="medicine">I need my medicine</button></div>
-<div class="card">
-  <button id="camera">Use hand gestures</button>
-  <p>Open palm: come. Fist: water. Peace sign: uncomfortable. OK sign: toilet. Thumb and little finger: hungry. Index and little finger: pain. One finger up: medicine. Hold for 1.5 seconds. Thumbs up sends, thumbs down cancels.</p>
-  <div class="stage"><video id="video" autoplay playsinline muted></video></div>
-  <p id="live"></p><progress id="hold" max="1" value="0"></progress>
-</div>
-<h2>My requests</h2><ul id="list"></ul>
+<header><b>Ishara Care</b><span id="who"></span><button id="logout" data-t="logout"></button></header><p data-t="offline" id="offline" class="alert" hidden></p>
+<div id="pending" class="card" hidden><h2 id="ask"></h2><button id="yes">👍 <span data-t="send"></span></button> <button id="no">👎 <span data-t="cancel"></span></button></div>
+<p id="message" role="status"></p><div id="buttons" class="big"></div>
+<div class="card"><button id="camera" data-t="camera"></button><div class="stage"><video id="video" autoplay playsinline muted></video></div>
+<p id="live"></p><progress id="hold" max="1" value="0"></progress><h3 data-t="guide"></h3><div id="guide"></div></div>
+<h2 data-t="mine"></h2><ul id="list"></ul>
 <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.22.0/dist/ort.min.js"></script>
 <script type="module" src="patient.js"></script>
 </body>

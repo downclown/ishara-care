@@ -1,11 +1,11 @@
-import { $, api, home } from "./common.js";
+import { $, api, home, t } from "./common.js";
 let registering = false;
 api("me").then(u => location.href = home(u.role)).catch(() => {});
 $("switch").onclick = () => {
   registering = !registering;
   $("extra").hidden = !registering;
-  $("heading").textContent = registering ? "Create an account" : "Log in";
-  $("switch").textContent = registering ? "I already have an account" : "Create an account";
+  $("heading").textContent = t(registering ? "create" : "login");
+  $("switch").textContent = t(registering ? "have" : "create");
 };
 $("form").onsubmit = async event => {
   event.preventDefault();
